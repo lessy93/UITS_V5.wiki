@@ -3,9 +3,7 @@
 * AI7.3 Načrt vpeljave - GitHub omogoča, da lahko uporabniki naredijo načrt vpeljave
 * AI7.5 Pretvorba sistema in podatkov - Na Githubu je omogočena pretvorba sistema in beleženje sprememb od začetka projekta
 * AI7.6 Testiranje sprememb - Na Githubu je omogočeno testiranje sprememb
-
-AI7.7 Končni sprejemni test
-Github omogoča da lastniki poslovnega procesa ocenijo delovanje in ga tudi komentirajo
+* AI7.7 Končni sprejemni test - Github omogoča da lastniki poslovnega procesa komentirajo in ocenijo delovanje
 
 **_Katere metrike procesa AI7 so na storitvi GitHub podprte samodejno?_**
 * Število napak, ugotovljenih z notranjimi ali zunanjimi revizijami v zvezi z namestitvijo in procesom potrditve

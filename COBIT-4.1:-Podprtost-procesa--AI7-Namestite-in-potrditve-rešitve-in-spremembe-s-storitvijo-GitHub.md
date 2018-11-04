@@ -11,4 +11,4 @@
 * Trajanje izpada aplikacij ali popravljanja podatkov zaradi nezadostnega testiranja
 
 **_Na kateri stopnji zrelostnega modela po procesu AI7 je podjetje, če uporablja storitev GitHub?_**
- Na 4. stopnji - Vodeno in merljivo
+Na 4. stopnji - Vodeno in merljivo

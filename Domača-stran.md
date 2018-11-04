@@ -4,3 +4,6 @@ Ta stran vsebuje simulacijo spremljanja razvoja programske opreme eHelpDesk za c
 
 ## Kaj je eHelpDesk
 eHelpDesk je programska rešitev, namenjeno srednje velikim in velikim organizacijam, ki želijo strokovno upravljati oddelke za tehnično podporo. eHelpDesk podpira in avtomatizira procese, povezane z naročili servisov.
+
+## Začetek
+Veseli smo vaših prispevkov in vaše povratnih informacij za ta projekt. Veseli nas, da ste se nam pridružili
